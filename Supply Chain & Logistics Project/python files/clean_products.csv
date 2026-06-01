@@ -1,0 +1,21 @@
+product_id,category,unit_weight_lbs
+PROD-001,Electronics,17.79
+PROD-002,Apparel,42.86
+PROD-003,Home Goods,33.34
+PROD-004,Automotive,27.54
+PROD-005,Industrial,8.29
+PROD-006,Electronics,8.29
+PROD-007,Apparel,4.03
+PROD-008,Home Goods,39.18
+PROD-009,Automotive,27.65
+PROD-010,Industrial,32.3
+PROD-011,Electronics,2.4
+PROD-012,Apparel,43.69
+PROD-013,Home Goods,37.71
+PROD-014,Automotive,10.74
+PROD-015,Industrial,9.41
+PROD-016,Electronics,9.48
+PROD-017,Apparel,14.73
+PROD-018,Home Goods,24.33
+PROD-019,Automotive,20.29
+PROD-020,Industrial,14.17
